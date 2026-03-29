@@ -1,0 +1,15 @@
+{
+  "name": "estimate-steel",
+  "version": "1.0.0",
+  "description": "Website to calculate steel weights and required stock material",
+  "license": "ISC",
+  "author": "Rashid Shaik",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node ./node_modules/tailwindcss/lib/cli.js -i ./src/styles/main.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
